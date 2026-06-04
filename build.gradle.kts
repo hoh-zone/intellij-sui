@@ -79,7 +79,7 @@ val pluginName = "intellij-sui-move"
 val pluginJarName = "intellij-sui-move-$pluginVersion"
 val javaVersion = JavaVersion.VERSION_21
 
-val kotlinReflectVersion = "2.3.21"
+val kotlinReflectVersion = "2.4.0"
 
 group = pluginGroup
 version = pluginVersion
