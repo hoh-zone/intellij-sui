@@ -114,7 +114,7 @@ allprojects {
     dependencies {
         implementation("org.jetbrains.kotlin:kotlin-reflect:$kotlinReflectVersion")
 
-        implementation("io.sentry:sentry:8.40.0") {
+        implementation("io.sentry:sentry:8.43.1") {
             exclude("org.slf4j")
         }
         implementation("org.apache.commons:commons-text:1.15.0")
