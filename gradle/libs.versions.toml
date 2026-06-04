@@ -9,7 +9,7 @@ clikt = "5.1.0"
 # plugins
 changelog = "2.5.0"
 intelliJPlatform = "2.16.0"
-kotlin = "2.3.21"
+kotlin = "2.4.0"
 grammarkit = "2023.3.0.3"
 download = "5.7.0"
 kover = "0.9.8"
